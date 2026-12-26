@@ -1,16 +1,20 @@
-## Hi there 👋
+# Olá, eu sou Luis Henrique Nunes Brito
 
-<!--
-**LuisNuness/LuisNuness** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor de Software e Designer de Interface, de Juazeiro do Norte, CE. Construo produtos web com foco em interfaces claras, usabilidade e código organizado.
 
-Here are some ideas to get you started:
+## Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- React e Next.js
+- JavaScript, HTML e CSS
+- Cloudflare
+
+## Projetos em destaque
+
+- **Psielo** — sistema para psicólogos, em desenvolvimento.
+- **Creative Coding** — experimentos de programação criativa, incluindo um buraco negro de Kerr em ASCII.
+- **Clokio Finance** — projeto voltado à organização financeira.
+
+## Contato
+
+- LinkedIn: [linkedin.com/in/luisnunesbrito](https://www.linkedin.com/in/luisnunesbrito/)
+- Instagram: [@luisn_brito](https://www.instagram.com/luisn_brito/)
