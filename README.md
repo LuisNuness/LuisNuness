@@ -10,9 +10,9 @@ Desenvolvedor de Software e Designer de Interface, de Juazeiro do Norte, CE. Con
 
 ## Projetos em destaque
 
-- **Psielo** — sistema para psicólogos, em desenvolvimento.
-- **Creative Coding** — experimentos de programação criativa, incluindo um buraco negro de Kerr em ASCII.
-- **Clokio Finance** — projeto voltado à organização financeira.
+- **Psielo**: sistema para psicólogos, em desenvolvimento.
+- **Creative Coding**: experimentos de programação criativa, incluindo um buraco negro de Kerr em ASCII.
+- **Clokio Finance**: projeto voltado à organização financeira.
 
 ## Contato
 
