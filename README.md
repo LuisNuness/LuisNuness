@@ -20,7 +20,9 @@ Meu SaaS principal: cardápio digital e pedidos para bares e restaurantes. O cli
 - **Creative Coding**: experimentos de programação criativa, incluindo um buraco negro de Kerr em ASCII.
 - **Clokio Finance**: projeto voltado à organização financeira.
 
-## Contato
+## Formação
 
-- LinkedIn: [linkedin.com/in/luisnunesbrito](https://www.linkedin.com/in/luisnunesbrito/)
-- Instagram: [@luisn_brito](https://www.instagram.com/luisn_brito/)
+- Análise e Desenvolvimento de Sistemas, Estácio
+- Técnico em Redes de Computadores, EEEP Amelia Figueiredo de Lavor, Iguatu/CE, 2018 a 2019, 1000 horas pelo MEDIOTEC
+
+## Contato
